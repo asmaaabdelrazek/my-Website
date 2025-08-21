@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day3-Task-Bootstrap</title>
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <style>
+        .services i {
+            font-size: 3rem;
+            /* color:white */
+        }
+
+        .services ul {
+            list-style-type: none;
+        }
+
+        a {
+            text-decoration: none;
+            color: black
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container  d-flex justify-content-between align-items-center">
+            <a class="navbar-brand fw-bold fs-4 mb-2 mb-lg-0" href="#">HOSTO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse mx-5 " id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item  px-3">
+                        <a class="nav-link active text-info fw-bold" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item  px-3">
+                        <a class="nav-link fw-bold" href="#">Layouts</a>
+                    </li>
+                    <li class="nav-item  px-3">
+                        <a class="nav-link fw-bold" href="#">Elements</a>
+                    </li>
+                    <li class="nav-item  px-3">
+                        <a class="nav-link fw-bold" href="#">Portfolio</a>
+                    </li>
+                    <li class="nav-item  px-3">
+                        <a class="nav-link fw-bold" href="#">Blog</a>
+                    </li>
+                    <li class="nav-item  px-3">
+                        <a class="nav-link fw-bold" href="#">Contact Us</a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <div id="carouselExampleIndicators" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner w-100 ">
+                    <div class="carousel-item active">
+                        <img src="./imgs/mountains.jpg" class="d-block w-100 " alt="..." style=" height:80vh;">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./imgs/nature.jpg" class="d-block w-100" alt="..." style=" height:80vh; ">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./imgs/cars1.jpg" class="d-block w-100 " alt="..." style=" height:80vh;">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+
+        </section>
+        <section class="services m-5">
+            <div class="container">
+                <div class="row g-0">
+                    <div class="col-12 col-md-4 text-center ">
+                        <div class="card text-white">
+                            <div class="card-body p-5 bg-info">
+                                <i class="fa-regular fa-thumbs-up "></i>
+                                <h5 class="card-title my-3">Service 1</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                                    Molestiae, quisquam dolorem tenetur ut maxime id?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 text-center">
+                        <div class="card text-white ">
+                            <div class="card-body bg-info p-5">
+                                <i class="fa-regular fa-thumbs-up"></i>
+                                <h5 class="card-title my-3">Service 1</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                                    Molestiae, quisquam dolorem tenetur ut maxime id?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 text-center">
+                        <div class="card text-white">
+                            <div class="card-body bg-info p-5 ">
+                                <i class="fa-regular fa-thumbs-up"></i>
+                                <h5 class="card-title my-3">Service 1</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                                    Molestiae, quisquam dolorem tenetur ut maxime id?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="plans mt-5 mb-5">
+            <div class="container text-center">
+                <h1 class="text-info-emphasis">Hosto <span class="text-info">plans</span> & <span
+                        class="text-info">pricing</span></h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit, laudantium?</p>
+                <div class="row g-3">
+
+                    <div class="col-12 col-sm-6  col-lg-3">
+                        <div class="card h-100">
+                            <div class="card-body p-0 pb-4 rounded-top ">
+                                <h5 class="card-title text-white bg-info rounded-top p-2 mb-0">Web Hosting</h5>
+                                <img src="./imgs/cars1.jpg" alt="" class="w-100 mb-3 mt-0">
+                                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi,
+                                    dolorem.</p>
+                                <a href="#" class="btn btn-info text-white">Sign Up Now
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6  col-lg-3">
+                        <div class="card h-100">
+                            <div class="card-body p-0 pb-4 rounded-top">
+                                <h5 class="card-title text-white bg-info rounded-top p-2 mb-0">Web Hosting</h5>
+                                <img src="./imgs/cars1.jpg" alt="" class="w-100 mb-3">
+                                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi,
+                                    dolorem.</p>
+                                <a href="#" class="btn btn-info text-white">Sign Up Now
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card h-100">
+                            <div class="card-body p-0 pb-4 rounded-top ">
+                                <h5 class="card-title text-white bg-info rounded-top p-2 mb-0">Web Hosting</h5>
+                                <img src="./imgs/cars1.jpg" alt="" class="w-100 mb-3">
+                                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi,
+                                    dolorem.</p>
+                                <a href="#" class="btn btn-info text-white">Sign Up Now
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12  col-sm-6 col-lg-3">
+                        <div class="card h-100">
+                            <div class="card-body p-0 pb-4 rounded-top">
+                                <h5 class="card-title text-white bg-info rounded-top p-2 mb-0">Web Hosting</h5>
+                                <img src="./imgs/cars1.jpg" alt="" class="w-100 mb-3">
+                                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi,
+                                    dolorem.</p>
+                                <a href="#" class="btn btn-info text-white">Sign Up Now
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <div class="container-fluid bg-dark text-light p-5  ">
+            <div class="row  gy-5 g-md-2  g-lg-5 ">
+                <div class="col-md-4 col-lg d-flex flex-column align-items-center ">
+                    <h5 data-bs-toggle="collapse" data-bs-target="#aboutCollapse"  
+                        aria-controls="aboutCollapse" style="cursor:pointer;">About Us
+                        <span class="mx-3"><i class="fa-solid fa-chevron-down"></i></span>
+                    </h5>
+                   
+                    <ul class="collapse" id="aboutCollapse" style="list-style-type: none;">
+                        <li class="my-3">
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        </li>
+                        <li class="my-3"><a href=""><i class="fa-solid fa-house text-info"></i></a> Lorem ipsum dolor
+                            sit amet.</li>
+                        <li class="my-3"><a href=""><i class="fa-solid fa-phone text-info"></i></a> +2 0210422254</li>
+                        <li class="my-3"><a href=""><i class="fa-solid fa-envelope text-info"></i></a> info@example.com
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="col-md-4 col-lg d-flex flex-column align-items-center">
+                    <h5 data-bs-toggle="collapse" data-bs-target="#navigationCollapse" 
+                        aria-controls="navigationCollapse" style="cursor:pointer;">navigation
+                    <span class="mx-3"><i class="fa-solid fa-chevron-down"></i></span></h5>
+                    <ul class="collapse" id="navigationCollapse" style="list-style-type: none;">
+                        <li class="my-3">
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        </li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-md-4 col-lg d-flex flex-column align-items-center">
+                    <h5 data-bs-toggle="collapse" data-bs-target="#usefulCollapse" 
+                        aria-controls="usefulCollapse" style="cursor:pointer;">Useful Links
+                    <span class="mx-3"><i class="fa-solid fa-chevron-down"></i></span></h5>
+                    <ul class="collapse" id="usefulCollapse" style="list-style-type: none;">
+                        <li class="my-3">
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        </li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-md-4 col-lg d-flex flex-column align-items-center">
+                    <h5 data-bs-toggle="collapse" data-bs-target="#recentPostsCollapse" 
+                        aria-controls="recentPostsCollapse" style="cursor:pointer;">Recent Posts
+                    <span class="mx-3"><i class="fa-solid fa-chevron-down"></i></span></h5>
+                    <ul class="collapse" id="recentPostsCollapse" style="list-style-type: none;">
+                        <li class="my-3">
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        </li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-md-4 col-lg d-flex flex-column align-items-center">
+                    <h5 data-bs-toggle="collapse" data-bs-target="#tagsCollapse" 
+                        aria-controls="tagsCollapse" style="cursor:pointer;">Tags
+                    <span class="mx-3"><i class="fa-solid fa-chevron-down"></i></span></h5>
+                    <ul class="collapse" id="tagsCollapse">
+                        <li class="my-3">
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        </li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+                        <li class="my-3"><a href=""></a> Lorem ipsum dolor sit amet.</li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/script.js"></script>
+
+</body>
+
+</html>
